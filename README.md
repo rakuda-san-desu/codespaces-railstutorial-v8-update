@@ -19,7 +19,7 @@
 
 - [Chrome](https://www.google.com/intl/ja/chrome/browser/) などのブラウザ（Chrome だとより快適に動作します）
 - [GitHub](https://github.co.jp/) のアカウント（もしまだであれば事前に作成しておきましょう）
-  [![GitHub Top](https://railstutorial.jp/images/codespaces-railstutorial/cs-github-top.png)](https://github.co.jp/)
+  [![GitHub Top](https://railstutorial.jp/images/codespaces-railstutorial/cs-github-top-v8.png)](https://github.co.jp/)
 
 <br>
 
@@ -34,10 +34,10 @@
    ![テンプレートリポジトリの作成画面](https://railstutorial.jp/images/codespaces-railstutorial/cs-repo-settings.png)
 
 1. 作成したリポジトリに飛んだら、`Code` から `Codespaces` タブに移動し、`Create codespace on main` をクリックします。
-   ![テンプレートリポジトリから Codespaces へ](https://railstutorial.jp/images/codespaces-railstutorial/cs-start.png)
+   ![テンプレートリポジトリから Codespaces へ](https://railstutorial.jp/images/codespaces-railstutorial/cs-start-v8.png)
 
-1. 環境構築が完了するのを待ちます。Codespacesのサーバーが立ち上がるまで数分掛かります。画面の左下に「リモートを開いています...」と表示されている間は、そのままお待ちください。
-   ![Codespaces の立ち上げ中の画面](https://railstutorial.jp/images/codespaces-railstutorial/cs-building.png)
+1. 環境構築が完了するのを待ちます。以下のような画面が表示されてからCodespacesのサーバーが立ち上がるまで数分掛かります。画面の左下に「リモートを開いています...」と表示されている間は、そのままお待ちください。
+   ![Codespaces の立ち上げ中の画面](https://railstutorial.jp/images/codespaces-railstutorial/cs-building-v8.png)
 
 1. 次のようなポップアップが表示された場合は、「フォルダーを信頼して続行」をクリックします。ここで開いているのは、本テンプレートから作成した自分のリポジトリなので、信頼して問題ありません。
    ![フォルダーを信頼して続行する](https://railstutorial.jp/images/codespaces-railstutorial/cs-trust-folder.png)
